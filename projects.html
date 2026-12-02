@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects — Yeganeh Ghasemi</title>
+
+    <meta
+        name="description"
+        content="Selected UI design and UX case study projects by Yeganeh Ghasemi."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- MAIN NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="site-nav" aria-label="Main navigation">
+
+            <a href="index.html" class="nav-logo">
+                YG.
+            </a>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="projects.html" aria-current="page">Projects</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- PROJECT FILTERS AND GALLERY -->
+        <section class="projects-gallery" aria-label="Project gallery">
+
+
+            <!-- CATEGORY FILTERS -->
+            <div class="project-filters">
+
+                <button
+                    type="button"
+                    class="filter-btn active"
+                    data-filter="all"
+                >
+                    ALL
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-filter="ui-design"
+                >
+                    UI DESIGN
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-filter="case-study"
+                >
+                    CASE STUDY
+                </button>
+
+            </div>
+
+
+            <!-- PROJECT CARDS -->
+            <div class="projects-section">
+
+
+                <!-- PROJECT 01: MYCHART -->
+                <article
+                    class="project-card"
+                    data-category="case-study"
+                >
+
+                    <div class="project-image">
+
+                        <img
+                            src="assets/images/mychart-project.jpg"
+                            alt="MyChart caregiver access case study preview"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <p class="section-label">
+                            01 / CASE STUDY
+                        </p>
+
+                        <h2>
+                            MyChart — Caregiver Access
+                        </h2>
+
+                        <p>
+                            Exploring privacy, permission control and
+                            caregiver access in patient health records.
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>UX Research</span>
+                            <span>Product Design</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 02: OZONED MED SPA -->
+                <article
+                    class="project-card"
+                    data-category="ui-design"
+                >
+
+                    <div class="project-image">
+
+                        <img
+                            src="assets/images/ozoned-med-spa.jpg"
+                            alt="Ozoned Med Spa UI design project preview"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <p class="section-label">
+                            02 / UI DESIGN
+                        </p>
+
+                        <h2>
+                            Ozoned Med Spa
+                        </h2>
+
+                        <p>
+                            A visual design project focused on creating
+                            a clear and engaging digital experience.
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>UI Design</span>
+                            <span>Visual Design</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
+
+
