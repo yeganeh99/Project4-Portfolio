@@ -49,6 +49,75 @@ img {
 
 
 /* ========================================
+   SHARED PILL BUTTON STYLE
+======================================== */
+
+.nav-links a,
+.hero-link,
+.filter-btn,
+.contact-item a {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    border: 1px solid var(--burgundy);
+    border-radius: 999px;
+
+    padding: 13px 25px;
+
+    background-color: transparent;
+    color: var(--burgundy);
+
+    text-decoration: none;
+
+    transition: color 0.4s ease;
+}
+
+/* Burgundy color fill */
+
+.nav-links a::before,
+.hero-link::before,
+.filter-btn::before,
+.contact-item a::before {
+
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-color: var(--burgundy);
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: transform 0.45s ease;
+
+    z-index: -1;
+}
+
+/* Hover animation */
+
+.nav-links a:hover::before,
+.hero-link:hover::before,
+.filter-btn:hover::before,
+.contact-item a:hover::before {
+
+    transform: scaleX(1);
+}
+
+.nav-links a:hover,
+.hero-link:hover,
+.filter-btn:hover,
+.contact-item a:hover {
+
+    color: var(--ivory);
+}
+
+/* ========================================
    2. INTRO SCREEN
 ======================================== */
 
