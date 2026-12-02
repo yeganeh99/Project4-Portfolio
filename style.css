@@ -738,6 +738,42 @@ img {
 
 }
 
+/* PAGE TRANSITION */
+
+.page-transition {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+
+    background-color: var(--burgundy);
+    color: var(--ivory);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-transition h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(60px, 12vw, 150px);
+    font-weight: 400;
+}
+
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
 
 /* ========================================
    12. REDUCED MOTION
