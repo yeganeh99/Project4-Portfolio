@@ -185,26 +185,26 @@ img {
     font-weight: 600;
 }
 
+/* Equal-width columns: every pill matches the widest one */
 .nav-links {
-    display: flex;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
     align-items: center;
     gap: 38px;
     list-style: none;
 }
 
 .nav-links a {
+    width: 100%;
     font-size: 13px;
     font-weight: 500;
-    transition: opacity 0.3s ease;
 }
 
-.nav-links a:hover {
-    opacity: 0.55;
-}
-
+/* Current page: same size as the other pills, shown filled */
 .nav-links a[aria-current="page"] {
-    border-bottom: 1px solid var(--burgundy);
-    padding-bottom: 5px;
+    background-color: var(--burgundy);
+    color: var(--ivory);
 }
 /* ========================================
    4. HERO SECTION
@@ -689,6 +689,7 @@ img {
 
     .nav-links a {
         font-size: 11px;
+        padding: 10px 14px;
     }
 
     .hero-section {
