@@ -259,12 +259,7 @@ img {
 }
 
 .hero-link {
-    display: inline-block;
     margin-top: 35px;
-    padding-bottom: 8px;
-
-    border-bottom: 1px solid var(--burgundy);
-
     font-size: 13px;
     font-weight: 600;
 }
@@ -500,41 +495,23 @@ img {
 .projects-gallery {
     padding: 70px 8% 120px;
 }
-
 .project-filters {
     display: flex;
     align-items: center;
-    gap: 35px;
-
+    gap: 15px;
     margin-bottom: 55px;
-    padding-bottom: 20px;
-
-    border-bottom: 1px solid var(--border-color);
 }
 
 .filter-btn {
-    background: none;
-    border: none;
-    cursor: pointer;
-
-    color: var(--text-muted);
-
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 600;
-    letter-spacing: 1.5px;
-
-    padding-bottom: 8px;
-
-    transition: color 0.3s ease;
-}
-
-.filter-btn:hover,
-.filter-btn.active {
-    color: var(--burgundy);
+    letter-spacing: 1px;
+    cursor: pointer;
 }
 
 .filter-btn.active {
-    border-bottom: 2px solid var(--burgundy);
+    background-color: var(--burgundy);
+    color: var(--ivory);
 }
 
 
@@ -670,16 +647,7 @@ img {
     line-height: 1.8;
 }
 
-.contact-item a {
-    display: inline-block;
-    border-bottom: 1px solid var(--border-color);
-    padding-bottom: 5px;
-    transition: opacity 0.3s ease;
-}
 
-.contact-item a:hover {
-    opacity: 0.6;
-}
 
 
 /* ========================================
