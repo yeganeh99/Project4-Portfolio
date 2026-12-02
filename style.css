@@ -372,7 +372,7 @@ img {
 
 .skill-item {
     display: grid;
-    grid-template-columns: 70px 1fr 40px;
+    grid-template-columns: 70px 1fr;
     align-items: center;
 
     padding: 27px 5px;
@@ -398,10 +398,6 @@ img {
     font-weight: 400;
 }
 
-.skill-arrow {
-    font-size: 20px;
-    text-align: right;
-}
 
 
 /* ========================================
@@ -722,7 +718,7 @@ img {
     }
 
     .skill-item {
-        grid-template-columns: 40px 1fr 25px;
+        grid-template-columns: 40px 1fr;
         padding: 23px 0;
     }
 
@@ -822,6 +818,572 @@ img {
     *::after {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
+    }
+
+}
+
+
+
+
+/* ========================================
+   13. CASE STUDY PAGE
+======================================== */
+
+.cs-section {
+    padding: 110px 10%;
+}
+
+.cs-tinted {
+    background-color: var(--cream-white);
+}
+
+.cs-dark {
+    background-color: var(--burgundy);
+    color: var(--ivory);
+}
+
+.cs-split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 80px;
+}
+
+.case-study .section-label {
+    margin-bottom: 22px;
+}
+
+/* Typography */
+
+.cs-h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 400;
+    line-height: 1.12;
+    max-width: 780px;
+    margin-bottom: 25px;
+}
+
+.cs-h3 {
+    font-family: var(--heading-font);
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.cs-p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--burgundy-light);
+}
+
+.cs-intro {
+    max-width: 760px;
+    margin-bottom: 50px;
+}
+
+.cs-sm {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--burgundy-light);
+}
+
+.cs-muted {
+    color: var(--text-muted);
+}
+
+.cs-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Hero */
+
+.cs-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 70px;
+    padding: 70px 10% 110px;
+}
+
+.cs-back {
+    display: inline-block;
+    margin-bottom: 45px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 13px;
+    font-weight: 500;
+    transition: border-color 0.3s ease;
+}
+
+.cs-back:hover {
+    border-color: var(--burgundy);
+}
+
+.cs-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 6vw, 80px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+    margin-bottom: 30px;
+}
+
+.cs-lead {
+    max-width: 540px;
+    margin-bottom: 45px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--burgundy-light);
+}
+
+.cs-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 40px;
+    max-width: 560px;
+    padding-top: 30px;
+    border-top: 1px solid var(--border-color);
+}
+
+.cs-meta dt {
+    margin-bottom: 8px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.cs-meta dd {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.cs-hero-phones {
+    display: flex;
+    gap: 28px;
+    align-items: flex-end;
+}
+
+.cs-phone-raised {
+    transform: translateY(-40px);
+}
+
+/* Phone frame: a 390 x 844 screen shown at 75% */
+
+.cs-phone {
+    position: relative;
+    flex: none;
+    width: 293px;
+    height: 633px;
+    border-radius: 30px;
+    overflow: hidden;
+    background-color: #EDF2F8;
+    box-shadow:
+        0 0 0 8px var(--burgundy),
+        0 24px 48px rgba(67, 1, 16, 0.18);
+}
+
+.cs-phone iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 390px;
+    height: 844px;
+    border: 0;
+    transform: scale(0.75);
+    transform-origin: top left;
+}
+
+.cs-hero-phones iframe {
+    pointer-events: none;
+}
+
+/* Grids and cards */
+
+.cs-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.cs-grid-2 {
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+}
+
+.cs-grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+}
+
+.cs-grid-4 {
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+}
+
+/* Cards contrast with the section behind them */
+
+.cs-card {
+    background-color: var(--cream-white);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 28px;
+}
+
+.cs-tinted .cs-card {
+    background-color: var(--ivory);
+}
+
+.cs-card-statement {
+    padding: 40px;
+}
+
+.cs-statement {
+    font-family: var(--heading-font);
+    font-size: 24px;
+    line-height: 1.45;
+}
+
+.cs-tinted .cs-card-dark {
+    background-color: var(--burgundy);
+    border-color: var(--burgundy);
+    color: var(--ivory);
+}
+
+.cs-stat {
+    font-family: var(--heading-font);
+    font-size: 52px;
+    line-height: 1;
+    margin-bottom: 14px;
+}
+
+.cs-big-num {
+    font-family: var(--heading-font);
+    font-size: 34px;
+    line-height: 1;
+    margin-bottom: 14px;
+}
+
+.cs-source {
+    margin-top: 14px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+/* Numbered items */
+
+.cs-num {
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: var(--burgundy);
+    color: var(--ivory);
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cs-numbered {
+    display: flex;
+    gap: 16px;
+}
+
+.cs-steps {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.cs-steps li {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.cs-decisions {
+    max-width: 620px;
+    margin-top: 60px;
+}
+
+.cs-decisions .cs-h3 {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+/* Walkthrough image */
+
+.cs-wide-image {
+    width: 100%;
+    margin-bottom: 40px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+/* Personas */
+
+.cs-persona {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cs-persona-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.cs-persona-head img {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.cs-persona-head .cs-h3 {
+    margin-bottom: 2px;
+}
+
+/* Key insight */
+
+.cs-insight {
+    max-width: 920px;
+    margin-bottom: 60px;
+    font-family: var(--heading-font);
+    font-size: clamp(26px, 3.2vw, 40px);
+    line-height: 1.35;
+}
+
+.cs-insight em {
+    border-bottom: 1px solid rgba(239, 223, 208, 0.4);
+}
+
+.cs-need {
+    border: 1px solid rgba(239, 223, 208, 0.25);
+    border-radius: 5px;
+    padding: 26px;
+}
+
+.cs-need-label {
+    margin-bottom: 14px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+
+.cs-need h3 {
+    margin-bottom: 8px;
+    font-family: var(--heading-font);
+    font-size: 21px;
+    font-weight: 400;
+}
+
+.cs-need p:last-child {
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+/* Final design flow */
+
+.cs-flow {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 70px 32px;
+    justify-items: center;
+}
+
+.cs-flow-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+    max-width: 320px;
+}
+
+.cs-flow-item figcaption .section-label {
+    margin-bottom: 10px;
+}
+
+/* Before / after table */
+
+.cs-table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.cs-table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: left;
+    color: var(--burgundy-light);
+}
+
+.cs-table th,
+.cs-table td {
+    padding: 18px 24px;
+}
+
+.cs-table thead th {
+    background-color: var(--burgundy);
+    color: var(--ivory);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.cs-table tbody tr {
+    border-top: 1px solid var(--border-color);
+}
+
+.cs-table tbody th {
+    width: 22%;
+    font-weight: 600;
+    color: var(--burgundy);
+}
+
+/* End of page */
+
+.cs-end {
+    padding: 90px 10% 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+}
+
+.cs-disclaimer {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+
+/* ========================================
+   14. PROJECT CARD COVER (PHONE SCREENS)
+======================================== */
+
+.project-link {
+    display: block;
+}
+
+.project-link:focus-visible {
+    outline: 2px solid var(--burgundy);
+    outline-offset: 6px;
+}
+
+.project-cover {
+    aspect-ratio: 4 / 3;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 6%;
+    padding-top: 8%;
+    overflow: hidden;
+    transition: transform 0.7s ease;
+}
+
+.project-card:hover .project-cover {
+    transform: scale(1.04);
+}
+
+/* Phone size follows the card width; script.js scales the screen to fit */
+
+.project-cover .cs-phone {
+    width: 34%;
+    height: auto;
+    aspect-ratio: 390 / 844;
+    border-radius: 16px;
+    box-shadow:
+        0 0 0 5px var(--burgundy),
+        0 18px 36px rgba(67, 1, 16, 0.18);
+}
+
+.project-cover .cs-phone:nth-child(2) {
+    margin-top: 9%;
+}
+
+.project-cover iframe {
+    pointer-events: none;
+    transform: scale(var(--screen-scale, 0.5));
+}
+
+
+/* ========================================
+   15. CASE STUDY RESPONSIVE
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .cs-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .cs-hero-phones {
+        justify-content: center;
+        padding-top: 40px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .cs-split {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .cs-flow {
+        grid-template-columns: 1fr;
+    }
+
+    .cs-section {
+        padding: 80px 7%;
+    }
+
+    .cs-hero {
+        padding: 50px 7% 80px;
+    }
+
+    .cs-hero-phones .cs-phone:nth-child(2) {
+        display: none;
+    }
+
+    .cs-phone-raised {
+        transform: none;
+    }
+
+    .cs-meta {
+        grid-template-columns: 1fr;
+    }
+
+    .cs-card-statement {
+        padding: 30px;
+    }
+
+    .cs-statement {
+        font-size: 20px;
     }
 
 }

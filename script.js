@@ -222,3 +222,29 @@ filterButtons.forEach(button => {
     });
 
 });
+
+
+/* ========================================
+   5. PROJECT CARD PHONE SCREENS
+   Scale each 390px-wide screen to fit its phone frame
+======================================== */
+
+const coverPhones = document.querySelectorAll(".project-cover .cs-phone");
+
+if (coverPhones.length && "ResizeObserver" in window) {
+
+    const phoneObserver = new ResizeObserver(entries => {
+
+        entries.forEach(entry => {
+
+            const scale = entry.contentRect.width / 390;
+
+            entry.target.style.setProperty("--screen-scale", scale);
+
+        });
+
+    });
+
+    coverPhones.forEach(phone => phoneObserver.observe(phone));
+
+}

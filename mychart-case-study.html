@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MyChart — Caregiver Access · Yeganeh Ghasemi</title>
+
+    <meta
+        name="description"
+        content="UX case study: redesigning MyChart's caregiver (proxy) access so older patients can find it, choose what a caregiver sees, and change or end that access at any time."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- MAIN NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="site-nav" aria-label="Main navigation">
+
+            <a href="index.html" class="nav-logo">YG.</a>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="projects.html" aria-current="page">Projects</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main class="case-study">
+
+        <!-- HERO -->
+        <section class="cs-hero">
+
+            <div class="cs-hero-text">
+
+                <a href="projects.html" class="cs-back">← All projects</a>
+
+                <p class="section-label">
+                    UX Case Study · Healthcare · Concept Redesign
+                </p>
+
+                <h1>Sharing your health with a caregiver, on your terms</h1>
+
+                <p class="cs-lead">
+                    Redesigning MyChart's caregiver (proxy) access so older
+                    patients can find it, choose exactly what a caregiver sees,
+                    and change or end that access at any time.
+                </p>
+
+                <dl class="cs-meta">
+                    <div>
+                        <dt>My role</dt>
+                        <dd>UX Researcher &amp; Designer (solo)</dd>
+                    </div>
+                    <div>
+                        <dt>Timeline</dt>
+                        <dd>[Fall 2026 · 4 weeks]</dd>
+                    </div>
+                    <div>
+                        <dt>Methods</dt>
+                        <dd>Secondary research, cognitive walkthrough, personas</dd>
+                    </div>
+                    <div>
+                        <dt>Tools</dt>
+                        <dd>Figma, FigJam</dd>
+                    </div>
+                </dl>
+
+            </div>
+
+            <div class="cs-hero-phones">
+                <div class="cs-phone cs-phone-raised">
+                    <iframe src="Assets/mychart/screens/home.html" title="Redesigned MyChart home screen" loading="lazy" tabindex="-1"></iframe>
+                </div>
+                <div class="cs-phone">
+                    <iframe src="Assets/mychart/screens/permissions.html" title="Redesigned permissions screen" loading="lazy" tabindex="-1"></iframe>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- OVERVIEW -->
+        <section class="cs-section cs-split">
+
+            <div>
+                <p class="section-label">Overview</p>
+                <h2 class="cs-h2">Caregiver access is all or nothing</h2>
+            </div>
+
+            <div class="cs-stack">
+                <p class="cs-p">
+                    Many older adults rely on a spouse, an adult child or a
+                    friend to help manage appointments, medications and bills.
+                    MyChart supports this through <strong>proxy access</strong>,
+                    but once it's granted, the caregiver can usually see the
+                    patient's whole record.
+                </p>
+                <p class="cs-p">
+                    That leaves patients with a hard choice: share everything,
+                    including private diagnoses, or share nothing and lose the
+                    help. I set out to understand where the current experience
+                    breaks down and redesign it around one idea:
+                    <strong>the patient decides what is shared, with whom, and
+                    for how long.</strong>
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- PROBLEM / GOAL -->
+        <section class="cs-section cs-tinted">
+
+            <div class="cs-grid cs-grid-2">
+                <div class="cs-card cs-card-statement">
+                    <p class="section-label">The problem</p>
+                    <p class="cs-statement">
+                        MyChart's caregiver access may not give patients enough
+                        clarity or control over what their caregivers can see.
+                    </p>
+                </div>
+                <div class="cs-card cs-card-statement cs-card-dark">
+                    <p class="section-label">The goal</p>
+                    <p class="cs-statement">
+                        A transparent, manageable sharing experience that
+                        protects privacy while still supporting caregiver
+                        involvement.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- RESEARCH -->
+        <section class="cs-section">
+
+            <p class="section-label">01 / Secondary research</p>
+            <h2 class="cs-h2">What the literature and real products told me</h2>
+            <p class="cs-p cs-intro">
+                I reviewed academic studies, existing UX case studies, hospital
+                documentation and benchmark products (like Apple Health's
+                sharing) to understand how patients feel about caregiver access.
+            </p>
+
+            <div class="cs-grid cs-grid-4">
+                <div class="cs-card">
+                    <p class="cs-stat">43.3%</p>
+                    <p class="cs-sm">of surveyed older patients knew shared portal access existed.</p>
+                    <p class="cs-source">JAMA Network Open, 2025</p>
+                </div>
+                <div class="cs-card">
+                    <h3 class="cs-h3">Privacy blocks sharing</h3>
+                    <p class="cs-sm">Privacy concerns stopped some older patients from granting caregiver access at all.</p>
+                    <p class="cs-source">BMC Health Services Research, 2025</p>
+                </div>
+                <div class="cs-card">
+                    <h3 class="cs-h3">Sensitive info matters most</h3>
+                    <p class="cs-sm">Patients worried most about caregivers seeing information such as HIV status and mental health.</p>
+                    <p class="cs-source">JAMA</p>
+                </div>
+                <div class="cs-card">
+                    <h3 class="cs-h3">Money is personal too</h3>
+                    <p class="cs-sm">Some patients didn't want caregivers seeing financial and billing details. It depended on the relationship.</p>
+                    <p class="cs-source">JAMA</p>
+                </div>
+                <div class="cs-card">
+                    <h3 class="cs-h3">Granular control wanted</h3>
+                    <p class="cs-sm">Older patients want control over what's shared with caregivers and what stays private.</p>
+                    <p class="cs-source">JMIR Aging, 2025</p>
+                </div>
+                <div class="cs-card">
+                    <h3 class="cs-h3">Roles aren't defined</h3>
+                    <p class="cs-sm">Portals rarely capture structured information about a caregiver's role and responsibilities.</p>
+                    <p class="cs-source">JMIR, 2024</p>
+                </div>
+                <div class="cs-card">
+                    <h3 class="cs-h3">Benchmarks do better</h3>
+                    <p class="cs-sm">Apple Health lets people pick categories, review what's shared, edit and stop sharing anytime. Froedtert separates records access from billing access.</p>
+                    <p class="cs-source">Apple · Froedtert</p>
+                </div>
+                <div class="cs-card">
+                    <h3 class="cs-h3">Proxy = full copy</h3>
+                    <p class="cs-sm">Hospital docs confirm a MyChart proxy often gets the same access and privileges as the patient.</p>
+                    <p class="cs-source">ARMC Epic MyChart</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- COGNITIVE WALKTHROUGH -->
+        <section class="cs-section cs-tinted">
+
+            <p class="section-label">02 / Cognitive walkthrough</p>
+            <h2 class="cs-h2">Walking the current flow, step by step</h2>
+            <p class="cs-p cs-intro">
+                I went through MyChart's live iOS app with one task:
+                <em>give a caregiver access, then take it away.</em> At each
+                step I asked whether an older patient would know what to do
+                next, and what they'd expect to happen.
+            </p>
+
+            <img
+                class="cs-wide-image"
+                src="Assets/mychart/walkthrough.jpg"
+                alt="Six screenshots of the current MyChart sharing flow, grouped into discovery, giving access and ending access"
+                loading="lazy"
+            >
+
+            <div class="cs-grid cs-grid-3">
+                <div class="cs-card cs-numbered"><span class="cs-num">1</span><div><h3 class="cs-h3">No way in from Home</h3><p class="cs-sm">The home screen has six shortcuts but nothing about sharing. Patients have to already know the feature exists.</p></div></div>
+                <div class="cs-card cs-numbered"><span class="cs-num">2</span><div><h3 class="cs-h3">Buried and confusingly named</h3><p class="cs-sm">Sharing lives in the hamburger menu under three similar labels: Sharing Hub, Share Everywhere, Link My Accounts.</p></div></div>
+                <div class="cs-card cs-numbered"><span class="cs-num">3</span><div><h3 class="cs-h3">Asks "who", never "what"</h3><p class="cs-sm">The Sharing Hub frames choices by relationship. It never asks what the patient wants to share.</p></div></div>
+                <div class="cs-card cs-numbered"><span class="cs-num">4</span><div><h3 class="cs-h3">Only two levels of access</h3><p class="cs-sm">Full account or billing only. There's no way to share a single condition or hide test results.</p></div></div>
+                <div class="cs-card cs-numbered"><span class="cs-num">5</span><div><h3 class="cs-h3">One option, late errors</h3><p class="cs-sm">The invite form offers just "Full Access – Adult", and errors only appear in a list after pressing Send.</p></div></div>
+                <div class="cs-card cs-numbered"><span class="cs-num">6</span><div><h3 class="cs-h3">Remove is the only control</h3><p class="cs-sm">Patients can revoke access, but can't edit, pause or set an end date. Access lasts until they remember to remove it.</p></div></div>
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAS -->
+        <section class="cs-section">
+
+            <p class="section-label">03 / Personas</p>
+            <h2 class="cs-h2">Three patients, three different needs</h2>
+            <p class="cs-p cs-intro">
+                Based on the research, I built three personas. Each wants help
+                from a caregiver, but on different terms.
+            </p>
+
+            <div class="cs-grid cs-grid-3">
+                <div class="cs-card cs-persona">
+                    <div class="cs-persona-head">
+                        <img src="Assets/mychart/persona-margaret.jpg" alt="Persona portrait of Margaret" loading="lazy">
+                        <div><h3 class="cs-h3">Margaret, 74</h3><p class="cs-sm cs-muted">Wants to share one condition</p></div>
+                    </div>
+                    <p class="cs-sm"><strong>Goal:</strong> Share access to one medical condition with her daughter.</p>
+                    <p class="cs-sm"><strong>Concern:</strong> Her daughter might also see other diagnoses, like Alzheimer's.</p>
+                    <p class="cs-sm"><strong>Need:</strong> Condition-based access control.</p>
+                </div>
+                <div class="cs-card cs-persona">
+                    <div class="cs-persona-head">
+                        <img src="Assets/mychart/persona-elena.jpg" alt="Persona portrait of Elena" loading="lazy">
+                        <div><h3 class="cs-h3">Elena, 61</h3><p class="cs-sm cs-muted">Wants to share only bills</p></div>
+                    </div>
+                    <p class="cs-sm"><strong>Goal:</strong> Share limited information with a caregiver.</p>
+                    <p class="cs-sm"><strong>Concern:</strong> The caregiver might see private lab results or records.</p>
+                    <p class="cs-sm"><strong>Need:</strong> Information-level permissions: billing without lab results.</p>
+                </div>
+                <div class="cs-card cs-persona">
+                    <div class="cs-persona-head">
+                        <img src="Assets/mychart/persona-robert.jpg" alt="Persona portrait of Robert" loading="lazy">
+                        <div><h3 class="cs-h3">Robert, 70</h3><p class="cs-sm cs-muted">Can't find the setting</p></div>
+                    </div>
+                    <p class="cs-sm"><strong>Goal:</strong> Find the option to share medical information with a caregiver.</p>
+                    <p class="cs-sm"><strong>Concern:</strong> Proxy Access and sharing settings are hard to locate.</p>
+                    <p class="cs-sm"><strong>Need:</strong> Clear navigation and discoverability.</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- KEY INSIGHT -->
+        <section class="cs-section cs-dark">
+
+            <p class="section-label">04 / Key insight</p>
+            <p class="cs-insight">
+                Sharing preferences change with the <em>sensitivity of the
+                information</em> and the <em>relationship with the
+                caregiver</em>, so one access level can't fit everyone.
+            </p>
+
+            <div class="cs-grid cs-grid-4">
+                <div class="cs-need"><p class="cs-need-label">Need 1</p><h3>Condition privacy</h3><p>Protect other conditions while sharing one.</p></div>
+                <div class="cs-need"><p class="cs-need-label">Need 2</p><h3>Permission transparency</h3><p>Understand and control exactly what a caregiver can see.</p></div>
+                <div class="cs-need"><p class="cs-need-label">Need 3</p><h3>Sharing discoverability</h3><p>Easily find and understand where to manage access.</p></div>
+                <div class="cs-need"><p class="cs-need-label">Need 4</p><h3>Access management</h3><p>See who has access and change it over time.</p></div>
+            </div>
+
+        </section>
+
+
+        <!-- FROM NEEDS TO DESIGN -->
+        <section class="cs-section">
+
+            <p class="section-label">05 / From needs to design</p>
+            <h2 class="cs-h2">Three focus areas, one wireframe at a time</h2>
+
+            <div class="cs-grid cs-grid-3">
+                <div class="cs-card"><p class="cs-big-num">01</p><h3 class="cs-h3">Discoverability</h3><p class="cs-sm">Put Sharing &amp; Access where patients already look: the home screen.</p></div>
+                <div class="cs-card"><p class="cs-big-num">02</p><h3 class="cs-h3">Permission control</h3><p class="cs-sm">Ask "what do you want to share?": by category, by condition, and for how long.</p></div>
+                <div class="cs-card"><p class="cs-big-num">03</p><h3 class="cs-h3">Access management</h3><p class="cs-sm">One place to see, edit, pause or end each caregiver's access.</p></div>
+            </div>
+
+            <div class="cs-decisions">
+                <h3 class="cs-h3">Dashboard decisions</h3>
+                <ol class="cs-steps">
+                    <li><span class="cs-num">1</span><p class="cs-sm">Merged <strong>Schedule an Appointment</strong> and <strong>Appointments</strong> into one tile to cut redundancy.</p></li>
+                    <li><span class="cs-num">2</span><p class="cs-sm">Kept six quick-access tiles and added <strong>Sharing &amp; Access</strong> as its own, easy-to-spot section.</p></li>
+                    <li><span class="cs-num">3</span><p class="cs-sm">Added <strong>Health Conditions</strong> as its own tile, so patients can see each condition and later choose which ones to share.</p></li>
+                </ol>
+            </div>
+
+        </section>
+
+
+        <!-- FINAL DESIGN -->
+        <section class="cs-section cs-tinted">
+
+            <p class="section-label">06 / Final design</p>
+            <h2 class="cs-h2">The redesigned sharing flow</h2>
+            <p class="cs-p cs-intro">
+                Follow Margaret as she invites her son Daniel to help with her
+                blood pressure and diabetes care, without sharing her
+                memory-care records. Tap the buttons inside each phone to move
+                through the prototype.
+            </p>
+
+            <div class="cs-flow">
+                <figure class="cs-flow-item">
+                    <div class="cs-phone">
+                        <iframe src="Assets/mychart/screens/home.html" title="Prototype: home screen with Sharing &amp; Access card" loading="lazy"></iframe>
+                    </div>
+                    <figcaption>
+                        <p class="section-label">Discoverability</p>
+                        <h3 class="cs-h3">Sharing on the home screen</h3>
+                        <p class="cs-sm">A dedicated card shows who has access and what kind, with one tap to manage it.</p>
+                    </figcaption>
+                </figure>
+                <figure class="cs-flow-item">
+                    <div class="cs-phone">
+                        <iframe src="Assets/mychart/screens/permissions.html" title="Prototype: choose what to share" loading="lazy"></iframe>
+                    </div>
+                    <figcaption>
+                        <p class="section-label">Permission control</p>
+                        <h3 class="cs-h3">Choose exactly what to share</h3>
+                        <p class="cs-sm">Toggle each category, pick individual conditions, and set how long access lasts. Sensitive records are off by default.</p>
+                    </figcaption>
+                </figure>
+                <figure class="cs-flow-item">
+                    <div class="cs-phone">
+                        <iframe src="Assets/mychart/screens/review.html" title="Prototype: review before sending" loading="lazy"></iframe>
+                    </div>
+                    <figcaption>
+                        <p class="section-label">Transparency</p>
+                        <h3 class="cs-h3">Review before sending</h3>
+                        <p class="cs-sm">A plain-language summary of what Daniel <em>will</em> and <em>won't</em> see, so nothing is shared by surprise.</p>
+                    </figcaption>
+                </figure>
+                <figure class="cs-flow-item">
+                    <div class="cs-phone">
+                        <iframe src="Assets/mychart/screens/manage.html" title="Prototype: manage sharing and access" loading="lazy"></iframe>
+                    </div>
+                    <figcaption>
+                        <p class="section-label">Access management</p>
+                        <h3 class="cs-h3">Edit, pause or end anytime</h3>
+                        <p class="cs-sm">Each caregiver shows their scope, end date and last activity. Patients can change access without starting over.</p>
+                    </figcaption>
+                </figure>
+            </div>
+
+        </section>
+
+
+        <!-- BEFORE / AFTER -->
+        <section class="cs-section">
+
+            <p class="section-label">07 / Before &amp; after</p>
+            <h2 class="cs-h2">What changed</h2>
+
+            <div class="cs-table-wrap">
+                <table class="cs-table">
+                    <thead>
+                        <tr><th scope="col">Area</th><th scope="col">Before</th><th scope="col">After</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Finding it</th><td>Hidden in the menu under 3 similar labels</td><td>Sharing &amp; Access card on the home screen</td></tr>
+                        <tr><th scope="row">What's shared</th><td>Full account or billing only</td><td>Per category and per condition</td></tr>
+                        <tr><th scope="row">Sensitive data</th><td>Shared with full access</td><td>Off by default, marked sensitive</td></tr>
+                        <tr><th scope="row">How long</th><td>Until manually removed</td><td>30 days, 6 months, a set date, or ongoing</td></tr>
+                        <tr><th scope="row">Errors</th><td>Listed after pressing Send</td><td>Shown inline, next to each field</td></tr>
+                        <tr><th scope="row">Changing access</th><td>Remove only</td><td>Edit, pause or remove, with activity history</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+        <!-- REFLECTION -->
+        <section class="cs-section cs-tinted cs-split">
+
+            <div>
+                <p class="section-label">08 / Reflection</p>
+                <h2 class="cs-h2">What I learned</h2>
+                <div class="cs-stack">
+                    <p class="cs-p"><strong>Privacy is relational.</strong> The same person may happily share bills with a spouse but not lab results with an adult child. Designing for "who" alone misses this.</p>
+                    <p class="cs-p"><strong>Defaults do the heavy lifting.</strong> Turning sensitive categories off by default protects patients who never open the advanced settings.</p>
+                </div>
+            </div>
+
+            <div>
+                <p class="section-label">Next steps</p>
+                <h2 class="cs-h2">Where I'd take it next</h2>
+                <ol class="cs-steps">
+                    <li><span class="cs-num">1</span><p class="cs-sm">Run moderated usability tests with older adults (65+) and their caregivers.</p></li>
+                    <li><span class="cs-num">2</span><p class="cs-sm">Design the caregiver's side: what they see when access is limited, paused or ending.</p></li>
+                    <li><span class="cs-num">3</span><p class="cs-sm">Check accessibility: larger text sizes, VoiceOver labels and contrast.</p></li>
+                    <li><span class="cs-num">4</span><p class="cs-sm">Explore reminders before access expires, so patients can renew with one tap.</p></li>
+                </ol>
+            </div>
+
+        </section>
+
+
+        <!-- NEXT -->
+        <section class="cs-end">
+            <p class="cs-disclaimer">
+                Concept project. Not affiliated with Epic Systems or MyChart.
+            </p>
+            <a href="projects.html" class="hero-link">Back to all projects</a>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
